@@ -1,0 +1,15 @@
+{
+  "name": "financas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema de controle financeiro pessoal — núcleo do motor financeiro (M0/M1)",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --import tsx --test \"packages/**/test/*.test.ts\"",
+    "test:db": "node --import tsx --test \"db/test/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p ."
+  }
+}
